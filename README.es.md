@@ -1,45 +1,32 @@
-<p align="right">
-  <a href="https://github.com/jc-morales-dev/jc-morales-dev/blob/main/README.md"><img src="https://img.shields.io/badge/English-1E293B?style=flat-square&labelColor=1E293B&logo=googletranslate&logoColor=64748B" alt="Cambiar a inglés" /></a>
-  &nbsp;
-  <a href="https://github.com/jc-morales-dev/jc-morales-dev/blob/main/README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-22D3EE?style=flat-square&labelColor=0F172A&logo=googletranslate&logoColor=0F172A" alt="Español (actual)" /></a>
-</p>
+[English](README.md) · [Español](README.es.md)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,45:0EA5E9,100:22D3EE&amp;height=180&amp;section=header&amp;text=Julio%20C%C3%A9sar%20Morales&amp;fontSize=38&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=React%20%2B%20Next.js%20%7C%20Websites%2C%20Dashboards%2C%20OpenAI%20and%20LLM%20integrations&amp;descAlignY=60&amp;descSize=18" alt="Julio Cesar Morales — React, TypeScript e integraciones LLM" />
+# Julio César Morales
+**Desarrollador React / TypeScript | Aplicaciones web, dashboards e integraciones con IA**
 
-<div align="center">
+Montevideo, Uruguay · En búsqueda laboral · Disponible ~30+ horas por semana  
+Español (nativo) · Inglés (conversacional)
 
-<img
-  width="100%"
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3200&amp;pause=1400&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=980&amp;height=60&amp;lines=React+%2B+Next.js+websites+y+dashboards;Integraciones+OpenAI+y+APIs+LLM;Freelance+y+colaboraciones"
-  alt="Texto animado de presentación"
-/>
+[Portafolio](https://julio-cesar-portfolio.vercel.app) · [CV (PDF)](https://github.com/jc-morales-dev/julio-cesar-portfolio/blob/main/public/CV-Julio-Cesar.pdf) · [LinkedIn](https://www.linkedin.com/in/julio-cesar-406314373/) · [Correo](mailto:juliocesarmoralesalvarado9@gmail.com)
 
-<p>
-  <b>Desarrollador React / TypeScript enfocado en demos con IA, dashboards y herramientas para developers.</b>
-</p>
+Desarrollo interfaces web y demostraciones con IA para startups y equipos pequeños. Mis proyectos públicos muestran cómo abordo un problema de producto, construyo la interfaz y valido los flujos principales.
 
-<img src="https://img.shields.io/badge/Enfoque-Demos%20IA%20%7C%20Dashboards%20%7C%20Dev%20tools-22D3EE?style=for-the-badge&labelColor=0F172A&color=22D3EE" alt="Enfoque" />
-<img src="https://img.shields.io/badge/Disponibilidad-30%2B%20hrs%2Fsemana-0EA5E9?style=for-the-badge&labelColor=0F172A&color=0EA5E9" alt="Disponibilidad" />
-<img src="https://img.shields.io/badge/Estado-Open%20to%20work-10B981?style=for-the-badge&labelColor=0F172A&color=10B981" alt="Estado" />
+## En qué puedo ayudarte
 
-</div>
+- **Sitios y aplicaciones web:** interfaces adaptables en React y Next.js, formularios y paneles.
+- **Integraciones con IA:** interfaces de chat, APIs de modelos de lenguaje y pruebas de concepto.
+- **Mejoras de frontend:** correcciones acotadas, estados de carga, error y vacío, accesibilidad y pruebas automatizadas.
 
-## Qué construyo
+Abierto a puestos junior, proyectos freelance y una primera tarea remunerada de alcance acotado.
 
-Websites en React + Next.js, dashboards, integraciones OpenAI/LLM y bug fixes acotados — con estados claros y CI en demos públicas.
+## Proyectos seleccionados
 
-## Con quién trabajo
+| Proyecto | Qué evaluar | Explorar |
+| --- | --- | --- |
+| **Chatbot Vortex** · demo en línea | Interfaz de chat multiproveedor, modo offline, historial local con búsqueda, exportación y pruebas de navegador. | [Demo](https://chatbot-vortex.vercel.app/) · [Código](https://github.com/jc-morales-dev/Chatbot-Vortex) · [CI](https://github.com/jc-morales-dev/Chatbot-Vortex/actions/workflows/ci.yml) |
+| **NovaClaw** · prototipo Android original v0.1 | Interfaz de programación en el dispositivo; el autor reporta pruebas en varios celulares Android. | [Video](https://github.com/user-attachments/assets/29875163-a0bf-43e2-a328-a04d1b033507) · [Código](https://github.com/jc-morales-dev/NovaClaw) · [CI](https://github.com/jc-morales-dev/NovaClaw/actions/workflows/ci.yml) |
+| **Portafolio** · sitio en línea | Sitio React/TypeScript, casos técnicos, SEO y formulario de contacto. | [Sitio](https://julio-cesar-portfolio.vercel.app) · [Código](https://github.com/jc-morales-dev/julio-cesar-portfolio) |
 
-Startups y equipos chicos. Abierto a una **tarea paga chica primero**. Disponible **~30+ hrs/semana**. **ES nativo / EN conversacional** (Montevideo).
-
-## Mejor evidencia
-
-| Evidencia | Enlace |
-| --- | --- |
-| **NovaClaw** (prototipo Android original v0.1 · varios Android) | [Repo](https://github.com/jc-morales-dev/NovaClaw) · [Demo completa (video)](https://github.com/user-attachments/assets/29875163-a0bf-43e2-a328-a04d1b033507) · [CI](https://github.com/jc-morales-dev/NovaClaw/actions/workflows/ci.yml) |
-| **Chatbot Vortex** (demo live) | [Live](https://chatbot-vortex.vercel.app/) · [Repo](https://github.com/jc-morales-dev/Chatbot-Vortex) · [v1.1.0](https://github.com/jc-morales-dev/Chatbot-Vortex/releases/tag/v1.1.0) |
-| **Portafolio** (live) | [Sitio](https://julio-cesar-portfolio.vercel.app) · [Repo](https://github.com/jc-morales-dev/julio-cesar-portfolio) |
-| **NEXUS** demo (← G0DM0D3 AGPL) | [Live](https://nexus-exec.vercel.app/) · [Repo](https://github.com/jc-morales-dev/NEXUS) · [demo release](https://github.com/jc-morales-dev/NEXUS/releases/tag/v0.1.0-demo) |
+Estos son proyectos públicos, prototipos y demostraciones, no afirmaciones de implementaciones comerciales en producción.
 
 ## Stack
 
@@ -123,5 +110,3 @@ Workspace multi-modelo con agente en sandbox. **Derivado de [G0DM0D3](https://gi
 <a href="mailto:juliocesarmoralesalvarado9@gmail.com"><img src="https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,45:0EA5E9,100:22D3EE&amp;height=110&amp;section=footer" alt="Pie decorativo" />
